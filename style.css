@@ -1,0 +1,57 @@
+/* ===== Animated Gradient Background ===== */
+body {
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1a2980);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== Scroll Progress Bar ===== */
+#progressBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: #00f5ff;
+  width: 0%;
+  z-index: 2000;
+  transition: width 0.2s;
+}
+
+/* ===== Section Reveal Animation ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Navbar Scroll Effect ===== */
+.scrolled {
+  background: rgba(0, 0, 0, 0.8) !important;
+  padding: 15px 8% !important;
+  transition: 0.3s;
+}
+
+/* ===== Magnetic Button Effect ===== */
+.btn {
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+/* ===== Floating Particles Background ===== */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
